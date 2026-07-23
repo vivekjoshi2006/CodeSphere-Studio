@@ -1,31 +1,32 @@
 # ⚙️ CodeSphere Studio – Web-Based Multi-Language IDE
 
-CodeSphere Studio is a modern, browser-based Integrated Development Environment (IDE) inspired by Visual Studio Code. Built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**, it enables developers to write, edit, execute, and manage **Python, Java, C++, and C** programs directly from the browser without installing compilers or maintaining backend servers.
+CodeSphere Studio is a modern **Web-Based Multi-Language Integrated Development Environment (IDE)** inspired by **Visual Studio Code**. Built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**, it enables developers to write, edit, compile, and execute **Python, Java, C++, and C** programs directly in the browser without installing local compilers or maintaining backend servers.
 
-Python programs execute entirely client-side using **Pyodide (WebAssembly)**, while Java, C++, and C leverage remote compilation APIs to provide fast and reliable code execution. The application features a virtual file system, split editor, integrated terminal, timeline history, and a responsive developer experience.
+Python programs run entirely inside the browser using **Pyodide (WebAssembly)**, while **Java**, **C++**, and **C** are executed through remote compilation APIs. The application features a Monaco-powered editor, virtual file system, integrated terminal, timeline history, split editor, and an intuitive developer experience.
 
 ---
 
 ## ✨ Features
 
-### 💻 Multi-Language Code Execution
+### 💻 Multi-Language Execution
 
-- 🐍 Execute Python locally using **Pyodide (WebAssembly)**
+- 🐍 Execute Python using **Pyodide (WebAssembly)**
 - ☕ Compile and run Java programs
-- ⚙️ Compile and execute C++ programs
-- 🖥️ Compile and execute C programs
-- Automatic stdout and stderr output handling
+- ⚙️ Compile and run C++ programs
+- 🖥️ Compile and run C programs
+- Real-time stdout and stderr output
 
 ---
 
-### 📝 Modern Code Editor
+### 📝 VS Code-Inspired Editor
 
-- Monaco Editor (VS Code editor)
+- Monaco Editor integration
 - Syntax highlighting
-- Auto-indentation
+- Auto indentation
 - Multiple language support
-- Split editor with independent workspaces
-- File-specific editor state
+- Split editor
+- Multiple open files
+- Independent editor panes
 
 ---
 
@@ -41,16 +42,16 @@ Python programs execute entirely client-side using **Pyodide (WebAssembly)**, wh
 
 ---
 
-### 💻 Integrated Terminal
+### 💻 Integrated Developer Panels
 
-- OUTPUT panel
-- PROBLEMS panel
+- OUTPUT
+- PROBLEMS
 - DEBUG CONSOLE
 - TERMINAL
-- PORTS panel
+- PORTS
 - Multiple terminal instances
 - Rename terminal tabs
-- Real-time execution logs
+- Execution logs
 
 ---
 
@@ -67,8 +68,7 @@ Python programs execute entirely client-side using **Pyodide (WebAssembly)**, wh
 
 - Automatic code snapshots
 - Debounced auto-save
-- Version history
-- Restore previous edits
+- Restore previous versions
 
 ---
 
@@ -85,9 +85,9 @@ Python programs execute entirely client-side using **Pyodide (WebAssembly)**, wh
 ### 📐 Resizable Workspace
 
 - Adjustable sidebar
-- Resizable editor panes
-- Adjustable terminal
-- Split-view editing
+- Resizable terminal
+- Adjustable editor panes
+- Split-screen editing
 
 ---
 
@@ -97,7 +97,7 @@ Python programs execute entirely client-side using **Pyodide (WebAssembly)**, wh
 - Dark theme
 - Responsive design
 - Smooth animations
-- Clean developer experience
+- Developer-friendly experience
 
 ---
 
@@ -112,13 +112,13 @@ Python programs execute entirely client-side using **Pyodide (WebAssembly)**, wh
 | Monaco Editor | Code Editor |
 | Zustand | State Management |
 | Pyodide (WebAssembly) | Python Runtime |
-| Godbolt API | Java/C++ Compilation |
+| Godbolt API | Java/C++ Compiler |
 | Wandbox API | Remote Compilation |
 | Vercel | Deployment |
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 code-sphere-studio/
@@ -127,10 +127,8 @@ code-sphere-studio/
 │   ├── components/
 │   │   ├── Panel/
 │   │   │   └── Terminal.tsx
-│   │   │
 │   │   ├── Sidebar/
 │   │   │   └── FileExplorer.tsx
-│   │   │
 │   │   ├── Editor/
 │   │   └── StatusBar/
 │   │
@@ -155,14 +153,14 @@ code-sphere-studio/
 
 ## Prerequisites
 
-Before running the project, ensure you have:
+Make sure you have the following installed:
 
-- Node.js 18+
+- Node.js (v18 or later)
 - npm
 
 ---
 
-## 1. Clone the Repository
+## 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/vivekjoshi2006/CodeSphere-Studio.git
@@ -170,7 +168,7 @@ git clone https://github.com/vivekjoshi2006/CodeSphere-Studio.git
 
 ---
 
-## 2. Navigate to the Project
+## 2️⃣ Navigate to the Project
 
 ```bash
 cd code-sphere-studio
@@ -178,7 +176,7 @@ cd code-sphere-studio
 
 ---
 
-## 3. Install Dependencies
+## 3️⃣ Install Dependencies
 
 ```bash
 npm install
@@ -186,7 +184,7 @@ npm install
 
 ---
 
-## 4. Start the Development Server
+## 4️⃣ Start the Development Server
 
 ```bash
 npm run dev
@@ -194,7 +192,9 @@ npm run dev
 
 ---
 
-## 5. Open in Browser
+## 5️⃣ Open the Application
+
+Visit:
 
 ```
 http://localhost:5173
@@ -202,14 +202,14 @@ http://localhost:5173
 
 ---
 
-# 🎯 Supported Languages
+# 🌐 Supported Languages
 
-| Language | Execution Method |
-|----------|------------------|
+| Language | Execution |
+|----------|-----------|
 | Python | Pyodide (WebAssembly) |
-| Java | Remote Compiler API |
-| C++ | Remote Compiler API |
-| C | Remote Compiler API |
+| Java | Remote Compilation API |
+| C++ | Remote Compilation API |
+| C | Remote Compilation API |
 
 ---
 
@@ -218,15 +218,15 @@ http://localhost:5173
 | Command | Description |
 |----------|-------------|
 | `npm run dev` | Starts the development server |
-| `npm run build` | Builds the application |
+| `npm run build` | Creates a production build |
 | `npm run preview` | Runs the production build locally |
 | `npm run lint` | Runs ESLint |
 
 ---
 
-# 🖥 Core Functionalities
+# 🎯 Core Functionalities
 
-- Multi-language execution
+- Multi-language code execution
 - Monaco code editor
 - Virtual file explorer
 - Split editor
@@ -237,7 +237,7 @@ http://localhost:5173
 - File download
 - Timeline history
 - Python outline parser
-- Error detection
+- Error highlighting
 - Responsive workspace
 
 ---
@@ -254,14 +254,14 @@ Optimized for:
 
 # ☁️ Deployment
 
-The application is optimized for deployment on **Vercel**.
+This project is deployment-ready for **Vercel**.
 
 ### Deploy Steps
 
 1. Push the repository to GitHub.
 2. Import the repository into Vercel.
 3. Vercel automatically detects the Vite configuration.
-4. Deploy.
+4. Click **Deploy**.
 
 No additional configuration is required.
 
@@ -271,14 +271,26 @@ No additional configuration is required.
 
 - Git integration
 - GitHub authentication
-- Live collaboration
 - AI code assistant
+- Live collaboration
 - Package manager
 - Theme customization
-- Docker execution sandbox
+- Docker sandbox
 - Keyboard shortcuts
 - Code formatting
 - Extension support
+
+---
+
+# 🙏 Acknowledgements
+
+This project is inspired by:
+
+- Visual Studio Code
+- Monaco Editor
+- Pyodide
+- Godbolt Compiler Explorer
+- Wandbox
 
 ---
 
@@ -313,18 +325,6 @@ git push origin feature/new-feature
 # 📄 License
 
 This project is licensed under the **MIT License**.
-
----
-
-# 🙏 Acknowledgements
-
-This project is inspired by:
-
-- Visual Studio Code
-- Monaco Editor
-- Pyodide
-- Godbolt Compiler Explorer
-- Wandbox
 
 ---
 
